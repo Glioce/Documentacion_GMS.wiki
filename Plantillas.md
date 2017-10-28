@@ -110,9 +110,9 @@ Si vas a traducir una función o variable específica, usa la siguiente plantill
 	<h2>Ejemplo</h2><!--No modifiques este título-->
 	<div id="example">
 		<pre class="gml-syntax">
-			///Inserta aquí el código del ejemplo
-			var a = 4;
-			show_message(a);
+///Inserta aquí el código del ejemplo
+var a = 4;
+show_message(a);
 		</pre>
 
 		Aquí explica tu ejemplo...
